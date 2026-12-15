@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+assets/.ambient_roses_chime.wav
+assets/.cached_*.wav
+screenshots/
